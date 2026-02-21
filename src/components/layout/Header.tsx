@@ -1,6 +1,11 @@
 import Link from "next/link";
+import { auth } from "@/auth";
+import KakaoLoginButton from "../auth/KakaoLoginButton";
+import SignOutButton from "../auth/SignOutButton";
 
-export default function Header() {
+export default async function Header() {
+  const session = await auth();
+
   return (
     <header className="fixed top-0 w-full z-50 bg-bg-primary/80 backdrop-blur-md border-b border-white/5">
       <nav className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
@@ -22,6 +27,21 @@ export default function Header() {
           <span className="text-sm text-text-muted cursor-default">
             About
           </span>
+          {session ? (
+            <div className="flex items-center gap-4">
+              {session.user?.image && (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img
+                  src={session.user.image}
+                  alt={session.user.name ?? "User"}
+                  className="w-8 h-8 rounded-full border border-white/10"
+                />
+              )}
+              <SignOutButton />
+            </div>
+          ) : (
+            <KakaoLoginButton />
+          )}
         </div>
       </nav>
     </header>
