@@ -15,16 +15,16 @@ export default function CallCounter({ current, goal }: CallCounterProps) {
             isComplete
               ? "text-status-confirmed"
               : isAlmostThere
-                ? "text-luv-pink"
+                ? "text-accent"
                 : "text-text-primary"
           }`}
         >
           {current}
         </span>
-        <span className="text-text-muted">/{goal} 러브콜</span>
+        <span className="text-text-muted">/{goal} 응원</span>
       </span>
       {isAlmostThere && (
-        <span className="text-xs text-luv-pink font-medium">
+        <span className="text-xs text-accent font-medium">
           거의 다 왔어요!
         </span>
       )}

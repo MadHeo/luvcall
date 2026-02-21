@@ -63,7 +63,7 @@ export default function ArtistDetail({ artist }: ArtistDetailProps) {
                 ? "green"
                 : artist.status === "completed"
                   ? "gray"
-                  : "pink"
+                  : "accent"
             }
           />
 
@@ -107,11 +107,11 @@ export default function ArtistDetail({ artist }: ArtistDetailProps) {
                   /{artist.goalCount}
                 </span>
               </p>
-              <p className="text-text-secondary mt-1">러브콜</p>
+              <p className="text-text-secondary mt-1">응원</p>
               {!isGoalReached && (
                 <p className="text-sm text-text-muted mt-2">
                   목표까지{" "}
-                  <span className="text-luv-pink font-medium">
+                  <span className="text-accent font-medium">
                     {remaining}명
                   </span>{" "}
                   남음

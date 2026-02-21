@@ -4,12 +4,12 @@ export default function Header() {
   return (
     <header className="fixed top-0 w-full z-50 bg-bg-primary/80 backdrop-blur-md border-b border-white/5">
       <nav className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-        <Link href="/" className="flex items-center gap-1 group">
-          <span className="text-2xl font-bold text-luv-pink transition-colors group-hover:text-luv-pink-light">
-            Luv
+        <Link href="/" className="flex items-center gap-1.5 group">
+          <span className="text-2xl font-bold text-accent transition-colors group-hover:text-accent-light">
+            서툰
           </span>
           <span className="text-2xl font-bold text-text-primary transition-colors group-hover:text-white">
-            Call
+            라이브
           </span>
         </Link>
         <div className="flex items-center gap-6">

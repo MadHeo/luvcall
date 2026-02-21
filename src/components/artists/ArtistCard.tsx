@@ -20,10 +20,10 @@ export default function ArtistCard({ artist, hasCalled }: ArtistCardProps) {
       <div
         className={`bg-bg-card rounded-2xl overflow-hidden transition-all duration-300 hover:bg-bg-card-hover hover:scale-[1.02] hover:shadow-lg ${
           isAlmostThere
-            ? "ring-1 ring-luv-pink/30 hover:shadow-luv-pink/10"
+            ? "ring-1 ring-accent/30 hover:shadow-accent/10"
             : isConfirmed
               ? "ring-1 ring-status-confirmed/30 hover:shadow-status-confirmed/10"
-              : "hover:shadow-luv-pink/5"
+              : "hover:shadow-accent/5"
         }`}
       >
         {/* Image Area */}
@@ -56,7 +56,7 @@ export default function ArtistCard({ artist, hasCalled }: ArtistCardProps) {
                   ? "green"
                   : artist.status === "completed"
                     ? "gray"
-                    : "pink"
+                    : "accent"
               }
             />
           </div>
