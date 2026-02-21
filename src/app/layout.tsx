@@ -15,9 +15,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "LuvCall - 당신의 러브콜이 공연을 만듭니다",
+  title: "서툰라이브 - 서툴어도 괜찮아, 함께라면 즐거우니까",
   description:
-    "인디 아티스트에게 러브콜을 보내세요. 50명의 러브콜이 모이면, 공연이 시작됩니다.",
+    "이제 막 시작하는 인디 아티스트를 응원해주세요. 50명의 응원이 모이면, 서툴지만 즐거운 공연이 시작됩니다.",
 };
 
 export default function RootLayout({

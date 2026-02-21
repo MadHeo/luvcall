@@ -11,7 +11,7 @@ export default function ProgressBar({ current, goal }: ProgressBarProps) {
   return (
     <div
       className={`h-2 bg-bg-elevated rounded-full overflow-hidden ${
-        isAlmostThere ? "animate-glow-pulse" : ""
+        isAlmostThere ? "animate-warm-glow" : ""
       }`}
     >
       <div

@@ -1,33 +1,33 @@
 @import "tailwindcss";
 
 @theme inline {
-  /* Brand Colors */
-  --color-luv-pink: #FF2D78;
-  --color-luv-pink-light: #FF5C99;
-  --color-luv-pink-dark: #CC1A5C;
-  --color-luv-purple: #7C3AED;
-  --color-luv-purple-light: #A855F7;
+  /* Brand Colors - 따뜻한 앰버/코랄 */
+  --color-accent: #E8A44A;
+  --color-accent-light: #F0BA6A;
+  --color-accent-dark: #C8883A;
+  --color-coral: #E8725A;
+  --color-coral-light: #F08E7A;
 
-  /* Dark Theme Palette */
-  --color-bg-primary: #0A0A0F;
-  --color-bg-secondary: #12121A;
-  --color-bg-card: #1A1A28;
-  --color-bg-card-hover: #222235;
-  --color-bg-elevated: #252538;
+  /* Warm Dark Theme */
+  --color-bg-primary: #0F0D0A;
+  --color-bg-secondary: #1A1714;
+  --color-bg-card: #231F1A;
+  --color-bg-card-hover: #2E2822;
+  --color-bg-elevated: #332D26;
 
-  /* Text */
-  --color-text-primary: #F0F0F5;
-  --color-text-secondary: #9898AD;
-  --color-text-muted: #5C5C73;
+  /* Warm Text */
+  --color-text-primary: #F5F0E8;
+  --color-text-secondary: #A89F93;
+  --color-text-muted: #6B6359;
 
   /* Status */
-  --color-status-calling: #FF2D78;
-  --color-status-confirmed: #10B981;
-  --color-status-completed: #6B7280;
+  --color-status-calling: #E8A44A;
+  --color-status-confirmed: #6BBF6B;
+  --color-status-completed: #7A756E;
 
   /* Progress bar gradient */
-  --color-progress-start: #FF2D78;
-  --color-progress-end: #7C3AED;
+  --color-progress-start: #E8A44A;
+  --color-progress-end: #E8725A;
 
   /* Fonts */
   --font-sans: var(--font-geist-sans), system-ui, sans-serif;
@@ -39,7 +39,6 @@ body {
   color: var(--color-text-primary);
 }
 
-/* Smooth scrollbar for dark theme */
 ::-webkit-scrollbar {
   width: 8px;
 }
@@ -51,24 +50,23 @@ body {
   border-radius: 4px;
 }
 
-/* Heart beat animation for call button */
-@keyframes heartBeat {
+/* Clap animation */
+@keyframes clapBounce {
   0%, 100% { transform: scale(1); }
-  25% { transform: scale(1.3); }
-  50% { transform: scale(1); }
-  75% { transform: scale(1.15); }
+  30% { transform: scale(1.25) rotate(-8deg); }
+  60% { transform: scale(1.1) rotate(4deg); }
 }
 
-.animate-heart {
-  animation: heartBeat 0.6s ease-in-out;
+.animate-clap {
+  animation: clapBounce 0.5s ease-in-out;
 }
 
-/* Glow pulse for "almost there" progress bars */
-@keyframes glowPulse {
-  0%, 100% { box-shadow: 0 0 8px rgba(255, 45, 120, 0.4); }
-  50% { box-shadow: 0 0 20px rgba(255, 45, 120, 0.7); }
+/* Warm glow for "almost there" */
+@keyframes warmGlow {
+  0%, 100% { box-shadow: 0 0 8px rgba(232, 164, 74, 0.3); }
+  50% { box-shadow: 0 0 18px rgba(232, 164, 74, 0.6); }
 }
 
-.animate-glow-pulse {
-  animation: glowPulse 2s ease-in-out infinite;
+.animate-warm-glow {
+  animation: warmGlow 2.5s ease-in-out infinite;
 }

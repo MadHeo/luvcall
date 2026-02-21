@@ -25,7 +25,7 @@ export default function CallButton({
     if (isDisabled) return;
     setIsAnimating(true);
     onToggle();
-    setTimeout(() => setIsAnimating(false), 600);
+    setTimeout(() => setIsAnimating(false), 500);
   };
 
   if (isGoalReached || status === "confirmed") {
@@ -61,19 +61,13 @@ export default function CallButton({
     return (
       <button
         onClick={handleClick}
-        className="w-full py-4 rounded-full font-bold border-2 border-luv-pink text-luv-pink bg-transparent hover:bg-luv-pink/10 transition-all active:scale-95 flex items-center justify-center gap-2 group"
+        className="w-full py-4 rounded-full font-bold border-2 border-accent text-accent bg-transparent hover:bg-accent/10 transition-all active:scale-95 flex items-center justify-center gap-2 group"
       >
-        <span className={isAnimating ? "animate-heart" : ""}>
-          <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
-            <path
-              fillRule="evenodd"
-              d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"
-              clipRule="evenodd"
-            />
-          </svg>
+        <span className={isAnimating ? "animate-clap" : ""}>
+          <span className="text-lg">👏</span>
         </span>
-        <span className="group-hover:hidden">러브콜 보냄</span>
-        <span className="hidden group-hover:inline">러브콜 취소하기</span>
+        <span className="group-hover:hidden">응원중!</span>
+        <span className="hidden group-hover:inline">응원 취소하기</span>
       </button>
     );
   }
@@ -81,18 +75,12 @@ export default function CallButton({
   return (
     <button
       onClick={handleClick}
-      className="w-full py-4 rounded-full font-bold text-white bg-linear-to-r from-luv-pink to-luv-purple hover:from-luv-pink-light hover:to-luv-purple-light transition-all active:scale-95 flex items-center justify-center gap-2"
+      className="w-full py-4 rounded-full font-bold text-bg-primary bg-linear-to-r from-accent to-coral hover:from-accent-light hover:to-coral-light transition-all active:scale-95 flex items-center justify-center gap-2"
     >
-      <span className={isAnimating ? "animate-heart" : ""}>
-        <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24">
-          <path
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"
-          />
-        </svg>
+      <span className={isAnimating ? "animate-clap" : ""}>
+        <span className="text-lg">👏</span>
       </span>
-      러브콜 보내기
+      응원하기
     </button>
   );
 }
